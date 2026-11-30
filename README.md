@@ -42,10 +42,10 @@ Every use of such a declaration must apply it at least up to its last `LocalRewr
 
 # Building from Source
 
-The fork's features are on the `local-rewrite-rules` branch:
+The fork's features are on the `local-rewrite-rules-TTT` branch:
 
 ```bash
-git clone -b local-rewrite-rules https://github.com/FernandoChu/lean4
+git clone -b local-rewrite-rules-TTT https://github.com/FernandoChu/lean4
 cd lean4
 cmake --preset release
 make -C build/release -j$(nproc || sysctl -n hw.logicalcpu)
